@@ -14,7 +14,7 @@ if (openingIntro) {
     openingIntro.addEventListener('animationend', event => {
       if (event.target === openingIntro && event.animationName === 'openingIntroOut') finishIntro();
     });
-    window.setTimeout(finishIntro, 3800);
+    window.setTimeout(finishIntro, 2300);
   } else {
     openingIntro.remove();
   }
